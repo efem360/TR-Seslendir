@@ -1,0 +1,1 @@
+Piper sesleri uygulama tarafından otomatik indirilir. Her model voices/Piper/<ses-kimliği>/ klasöründe tutulur. Bu klasöre elle dosya koymanız gerekmez.
