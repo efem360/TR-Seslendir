@@ -1,14 +1,14 @@
-
 <!--
 ╔══════════════════════════════════════════════════════════════════════╗
-║                    TURKISH TEXT-TO-SPEECH READER                    ║
-║               Professional GitHub Documentation                    ║
+║                    TURKISH TEXT-TO-SPEECH READER                     ║
+║                 Professional GitHub Documentation                   ║
 ╚══════════════════════════════════════════════════════════════════════╝
 -->
 
 <div align="center">
 
 # 🔊 Turkish Text-to-Speech Reader
+
 ### Multi-Engine • Local and Online • Turkish Text-to-Speech Platform
 
 <p>
@@ -20,69 +20,91 @@
 </p>
 
 <p>
-  A Turkish text-to-speech application designed to manage
-  different speech synthesis engines through a single interface on Windows.
+  A Turkish text-to-speech application designed to manage different
+  speech synthesis engines through a single interface on Windows.
 </p>
+
 <p>
-  <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
-  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Flask-3.x-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
-  <img src="https://img.shields.io/badge/Language-English%20%2B%20Turkish-E30A17?style=for-the-badge" alt="Language">
+  <a href="https://www.microsoft.com/windows">
+    <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
+  </a>
+  <a href="https://www.python.org/">
+    <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12">
+  </a>
+  <a href="https://flask.palletsprojects.com/">
+    <img src="https://img.shields.io/badge/Flask-3.x-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
+  </a>
+  <a href="#turkish-character-and-unicode-support">
+    <img src="https://img.shields.io/badge/Language-Turkish-E30A17?style=for-the-badge" alt="Turkish">
+  </a>
 </p>
+
 <p>
-  <img src="https://img.shields.io/badge/Architecture-64--bit-blue?style=flat-square">
-  <img src="https://img.shields.io/badge/Interface-Web%20UI-purple?style=flat-square">
-  <img src="https://img.shields.io/badge/Engines-Multi--Engine-success?style=flat-square">
-  <img src="https://img.shields.io/badge/Operating%20Mode-Local%20%2B%20Online-orange?style=flat-square">
+  <a href="https://www.python.org/">
+    <img src="https://img.shields.io/badge/Architecture-64--bit-blue?style=flat-square" alt="64-bit Architecture">
+  </a>
+  <a href="#application-interface">
+    <img src="https://img.shields.io/badge/Interface-Web%20UI-purple?style=flat-square" alt="Web UI">
+  </a>
+  <a href="#supported-speech-engines">
+    <img src="https://img.shields.io/badge/Engines-Multi--Engine-success?style=flat-square" alt="Multi Engine">
+  </a>
+  <a href="#how-speech-engines-work">
+    <img src="https://img.shields.io/badge/Operating%20Mode-Local%20%2B%20Online-orange?style=flat-square" alt="Local and Online">
+  </a>
 </p>
 
 </div>
 
 ---
 
+<a id="table-of-contents"></a>
+
 # 📖 Table of Contents
 
-- [1. About the Project](#-1-about-the-project)
-- [2. Project Objectives](#-2-project-objectives)
-- [3. Core Features](#-3-core-features)
-- [4. Supported Speech Engines](#-4-supported-speech-engines)
-- [5. System Architecture](#-5-system-architecture)
-- [6. Technology and Software Stack](#-6-technology-and-software-stack)
-- [7. System Requirements](#-7-system-requirements)
-- [8. Project Directory Structure](#-8-project-directory-structure)
-- [9. Installation](#-9-installation)
-- [10. Running the Application](#-10-running-the-application)
-- [11. How Speech Engines Work](#-11-how-speech-engines-work)
-- [12. Speech Rate Management](#-12-speech-rate-management)
-- [13. Turkish Character and Unicode Support](#-13-turkish-character-and-unicode-support)
-- [14. Model Management](#-14-model-management)
-- [15. Storage and File Management](#-15-storage-and-file-management)
-- [16. Application Interface](#-16-application-interface)
-- [17. API and Backend Architecture](#-17-api-and-backend-architecture)
-- [18. Logging and Error Management](#-18-logging-and-error-management)
-- [19. Performance and Resource Management](#-19-performance-and-resource-management)
-- [20. Security and Privacy](#-20-security-and-privacy)
-- [21. Testing and Verification](#-21-testing-and-verification)
-- [22. Development and Contributions](#-22-development-and-contributions)
-- [23. Version History](#-23-version-history)
-- [24. Roadmap](#-24-roadmap)
-- [25. Known Limitations](#-25-known-limitations)
-- [26. License and Third-Party Components](#-26-license-and-third-party-components)
-- [27. Project Information](#-27-project-information)
+- [1. About the Project](#about-the-project)
+- [2. Project Purpose](#project-purpose)
+- [3. Main Features](#main-features)
+- [4. Supported Speech Engines](#supported-speech-engines)
+- [5. System Architecture](#system-architecture)
+- [6. Technology and Software Infrastructure](#technology-and-software-infrastructure)
+- [7. System Requirements](#system-requirements)
+- [8. Project Directory Structure](#project-directory-structure)
+- [9. Installation](#installation)
+- [10. Running the Application](#running-the-application)
+- [11. How Speech Engines Work](#how-speech-engines-work)
+- [12. Speech Speed Management](#speech-speed-management)
+- [13. Turkish Character and Unicode Support](#turkish-character-and-unicode-support)
+- [14. Model Management](#model-management)
+- [15. Storage and File Management](#storage-and-file-management)
+- [16. Application Interface](#application-interface)
+- [17. API and Backend Structure](#api-and-backend-structure)
+- [18. Logging and Error Management](#logging-and-error-management)
+- [19. Performance and Resource Management](#performance-and-resource-management)
+- [20. Security and Privacy](#security-and-privacy)
+- [21. Testing and Verification](#testing-and-verification)
+- [22. Development and Contributing](#development-and-contributing)
+- [23. Version History](#version-history)
+- [24. Roadmap](#roadmap)
+- [25. Known Limitations](#known-limitations)
+- [26. License and Third-Party Components](#license-and-third-party-components)
+- [27. Project Information](#project-information)
 
 ---
 
+<a id="about-the-project"></a>
+
 # 🔊 1. About the Project
 
-**Turkish Text-to-Speech Reader** is a Windows-focused desktop utility application that converts text into audio files using different artificial speech synthesis technologies.
+Turkish Text-to-Speech Reader is a Windows-oriented desktop utility application that converts text into audio files using different artificial speech synthesis technologies.
 
-Unlike conventional text-reading software, this project aims to bring multiple Text-to-Speech (TTS) engines together within a common user interface.
+Unlike conventional text-reading software, the application aims to bring multiple Text-to-Speech (TTS) engines together under a shared user interface.
 
-The primary approach is to allow different speech synthesis technologies to be selected, managed, and used through a single application.
+The project's core approach is to make different speech synthesis technologies selectable, manageable, and usable through a single application.
 
-The system is designed to support both locally running speech engines and online speech services.
+The system is designed to support both locally operated speech engines and online speech services.
 
-The application's local web-based interface runs on Python and Flask. Users can access the application's local address through an internet browser to perform text-to-speech and model management operations.
+The application's local web-based interface runs on Python and Flask. Users can connect to the application's local address through a web browser to perform text-to-speech and model management operations.
 
 ## Main project components
 
@@ -99,35 +121,39 @@ The application's local web-based interface runs on Python and Flask. Users can 
 
 ---
 
-# 🎯 2. Project Objectives
+<a id="project-purpose"></a>
 
-The primary objective of this project is to combine different speech synthesis systems into a single application, reducing the need to install and manage each system separately.
+# 🎯 2. Project Purpose
 
-### Design objectives
+The primary purpose of developing this project is to combine different speech synthesis systems within a single application, reducing the need to install and manage each system separately.
+
+## Design objectives
 
 - Convert Turkish text into speech.
 - Support multiple speech engines.
 - Provide local and online speech synthesis together.
 - Allow speech models to be managed within the application.
 - Provide users with an understandable interface.
-- Store generated audio files locally.
-- Allow engines to operate independently.
-- Avoid unnecessary consumption of system resources.
-- Ensure correct transmission and pronunciation of Turkish characters.
-- Establish an architecture that allows new speech engines to be added in the future.
+- Store audio files locally.
+- Allow engines to operate independently of one another.
+- Prevent unnecessary consumption of system resources.
+- Preserve and pronounce Turkish characters correctly.
+- Establish an architecture suitable for integrating additional speech engines in the future.
 
-### Design principles
+## Design principles
 
 1. **Modularity:** Each speech engine should have its own operating structure.
-2. **Independence:** An error in one engine should not unnecessarily affect the use of other engines.
+2. **Independence:** A failure in one engine should not unnecessarily affect the use of other engines.
 3. **Local control:** Model files belonging to local engines should be manageable within the project.
 4. **Performance:** Unnecessary background operations should be avoided.
-5. **Transparency:** Installation, verification, and error states should be clearly presented to the user.
+5. **Transparency:** Installation, verification, and error states should be clearly displayed to the user.
 6. **Compatibility:** Existing features should be preserved in subsequent versions.
 
 ---
 
-# ✨ 3. Core Features
+<a id="main-features"></a>
+
+# ✨ 3. Main Features
 
 ## 3.1. Multi-engine support
 
@@ -142,28 +168,32 @@ Supported engines:
 
 ## 3.2. Local speech synthesis
 
-Local engines are designed to work without an internet connection after their required models have been installed on the computer.
+Local engines are designed to operate without an internet connection once the required models have been installed on the computer.
 
-This allows audio generation without depending on an internet connection.
+This structure allows speech generation without depending on an internet connection.
+
+Offline operation depends on all required dependencies and model files for the relevant engine being available on the computer.
 
 ## 3.3. Online speech synthesis
 
 Online speech generation can be performed through Microsoft Edge TTS.
 
-An internet connection is required to use this online engine.
+An internet connection is required to use the online engine.
 
 ## 3.4. Model installation
 
-The application can manage the required model files for local speech engines.
+The required model files for local speech engines can be managed by the application.
 
 ## 3.5. Model verification
 
 The availability and usability of installed model files can be checked through a separate operation.
 
-Installation and verification are two different processes:
+Installation and verification are different operations:
 
-- Installation: Obtaining model files and placing them in the appropriate location.
-- Verification: Checking whether a model is usable.
+- **Installation:** Obtaining model files and placing them in the appropriate location.
+- **Verification:** Checking model files, configurations, and required dependencies.
+
+The mere presence of a model's files does not prove that it can successfully generate speech.
 
 ## 3.6. Speech generation
 
@@ -175,25 +205,27 @@ Generated audio files can be stored in the output directory within the project.
 
 ## 3.8. Storage management
 
-Displaying storage usage for model and cache directories is an intended feature.
+The application aims to display storage usage for model and cache directories.
 
-## 3.9. Speech rate
+## 3.9. Speech speed
 
-Speech rate can be adjusted to the extent supported by the selected speech engine.
+Speech speed can be adjusted to the extent that the selected speech engine actually supports it.
 
-## 3.10. Error logs
+## 3.10. Error logging
 
-Errors occurring during application operation are intended to be stored in a log file.
+The application aims to store errors that occur during operation in a log file.
 
 ---
+
+<a id="supported-speech-engines"></a>
 
 # 🎙️ 4. Supported Speech Engines
 
 ## 4.1. Piper TTS
 
-Piper is a locally running Text-to-Speech solution.
+[Piper TTS](https://github.com/rhasspy/piper) is a locally operated Text-to-Speech solution.
 
-Piper voice profiles in this project:
+Piper voice profiles used in the project:
 
 | Voice Profile | Engine | Operating Mode |
 |---|---|---|
@@ -201,17 +233,17 @@ Piper voice profiles in this project:
 | Fahrettin | Piper | Local |
 | Fettah | Piper | Local |
 
-### Core features of Piper
+### Main features of Piper
 
 - Local speech synthesis.
 - Model files stored on the computer.
-- Ability to operate without an internet connection.
-- Command-line or Python integration.
-- Operation using model configuration files.
+- Offline operation once the required components have been installed.
+- Ability to operate through command-line or Python integration.
+- Support for model configuration files.
 
 ### Model files
 
-Piper models generally consist of a model file and its associated configuration file.
+Piper models generally consist of a model file and its corresponding configuration file.
 
 Example:
 
