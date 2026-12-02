@@ -575,6 +575,8 @@ The directory where application logs are stored.
 
 ---
 
+<a id="installation"></a>
+
 # ⚙️ 9. Installation
 
 ## 9.1. Python installation
