@@ -49,7 +49,7 @@
 - [6. Technology and Software Stack](#-6-technology-and-software-stack)
 - [7. System Requirements](#-7-system-requirements)
 - [8. Project Directory Structure](#-8-project-directory-structure)
-- [9. Installation](#-9-Installation)
+- [9. Installation](#installation)
 - [10. Running the Application](#-10-running-the-application)
 - [11. How Speech Engines Work](#-11-how-speech-engines-work)
 - [12. Speech Rate Management](#-12-speech-rate-management)
