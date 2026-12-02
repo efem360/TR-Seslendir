@@ -1,10 +1,3 @@
-<!--
-╔══════════════════════════════════════════════════════════════════════╗
-║                    TURKISH TEXT-TO-SPEECH READER                    ║
-║               Professional GitHub Documentation                    ║
-╚══════════════════════════════════════════════════════════════════════╝
--->
-
 <div align="center">
 
 # 🔊 Turkish Text-to-Speech Reader
