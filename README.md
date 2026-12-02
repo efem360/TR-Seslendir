@@ -44,15 +44,15 @@
 - [1. About the Project](#-1-about-the-project)
 - [2. Project Objectives](#-2-project-objectives)
 - [3. Core Features](#-3-core-features)
-- [4. Supported Speech Engines](#-4-supported-speech-engines)
-- [5. System Architecture](#-5-system-architecture)
+- [4. Supported Speech Engines](#supported-engines)
+- [5. System Architecture](#system-architecture)
 - [6. Technology and Software Stack](#-6-technology-and-software-stack)
-- [7. System Requirements](#-7-system-requirements)
+- [7. System Requirements](#system-requirements)
 - [8. Project Directory Structure](#-8-project-directory-structure)
 - [9. Installation](#installation)
-- [10. Running the Application](#-10-running-the-application)
+- [10. Running the Application](#running-application)
 - [11. How Speech Engines Work](#-11-how-speech-engines-work)
-- [12. Speech Rate Management](#-12-speech-rate-management)
+- [12. Speech Rate Management](#speech-rate)
 - [13. Turkish Character and Unicode Support](#-13-turkish-character-and-unicode-support)
 - [14. Model Management](#-14-model-management)
 - [15. Storage and File Management](#-15-storage-and-file-management)
@@ -62,12 +62,12 @@
 - [19. Performance and Resource Management](#-19-performance-and-resource-management)
 - [20. Security and Privacy](#-20-security-and-privacy)
 - [21. Testing and Verification](#-21-testing-and-verification)
-- [22. Development and Contributions](#-22-development-and-contributions)
+- [22. Development and Contributions](#development)
 - [23. Version History](#-23-version-history)
-- [24. Roadmap](#-24-roadmap)
-- [25. Known Limitations](#-25-known-limitations)
-- [26. License and Third-Party Components](#-26-license-and-third-party-components)
-- [27. Project Information](#-27-project-information)
+- [24. Roadmap](#roadmap)
+- [25. Known Limitations](#limitations)
+- [26. License and Third-Party Components](#license)
+- [27. Project Information](#project-information)
 
 ---
 
@@ -132,7 +132,6 @@ The primary objective of this project is to combine different speech synthesis s
 
 Different TTS technologies can be used through a single interface.
 
-	<a id="supported-engines"></a>
 Supported engines:
 
 - Piper
@@ -186,6 +185,7 @@ Speech rate can be adjusted to the extent supported by the selected speech engin
 Errors occurring during application operation are intended to be stored in a log file.
 
 ---
+<a id="supported-engines"></a>
 
 # 🎙️ 4. Supported Speech Engines
 
@@ -317,6 +317,7 @@ Therefore:
 - Service availability depends on external service conditions.
 
 ---
+<a id="system-architecture"></a>
 
 # 🏗️ 5. System Architecture
 
@@ -454,6 +455,7 @@ The project's Python dependencies are stored in the `.venv` directory.
 This separates project-specific packages from Python packages installed globally on the system.
 
 ---
+<a id="system-requirements"></a>
 
 # 🖥️ 7. System Requirements
 
@@ -671,6 +673,7 @@ python -c "import pygame; print('Pygame:', pygame.version.ver)"
 ```
 
 ---
+<a id="running-application"></a>
 
 # ▶️ 10. Running the Application
 
@@ -735,6 +738,7 @@ The text is converted into audio data using the method supported by the relevant
 The generated audio file is saved in the application's output directory.
 
 ---
+<a id="speech-rate"></a>
 
 # 🎚️ 12. Speech Rate Management
 
@@ -1268,6 +1272,7 @@ These operations should be performed.
 Before distribution, the ZIP file should be checked for accessibility and file integrity.
 
 ---
+<a id="development"></a>
 
 # 👨‍💻 22. Development and Contributions
 
@@ -1335,6 +1340,7 @@ Improvements defined for v2.3:
 **v2.3 should not be considered a released version until these items have been implemented and their verification has been completed.**
 
 ---
+<a id="roadmap"></a>
 
 # 🛣️ 24. Roadmap
 
@@ -1368,6 +1374,7 @@ Improvements defined for v2.3:
 These items are development proposals; they do not mean that the features have already been completed in the current version.
 
 ---
+<a id="limitations"></a>
 
 # ⚠️ 25. Known Limitations
 
@@ -1396,6 +1403,7 @@ Local speech synthesis performance depends on the size of the model being used a
 The licenses, distribution conditions, and usage rights of the speech models must be examined separately.
 
 ---
+<a id="license"></a>
 
 # ⚖️ 26. License and Third-Party Components
 
@@ -1425,6 +1433,7 @@ Therefore:
 **The final license of the project must be determined separately by the repository owner.**
 
 ---
+<a id="project-information"></a>
 
 # ℹ️ 27. Project Information
 
