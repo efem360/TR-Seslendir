@@ -11,28 +11,33 @@
 ### Multi-Engine • Local and Online • Turkish Text-to-Speech Platform
 
 <p>
-  <strong>Python</strong> ·
-  <strong>Flask</strong> ·
-  <strong>JavaScript</strong> ·
-  <strong>Piper TTS</strong> ·
-  <strong>Edge TTS</strong>
+  <a href="https://www.microsoft.com/windows">
+    <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
+  </a>
+  <a href="https://www.python.org/">
+    <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12">
+  </a>
+  <a href="https://flask.palletsprojects.com/">
+    <img src="https://img.shields.io/badge/Flask-3.x-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
+  </a>
+  <a href="#turkce-karakter-ve-unicode-destegi">
+    <img src="https://img.shields.io/badge/Language-Turkish-E30A17?style=for-the-badge" alt="Turkish">
+  </a>
 </p>
 
 <p>
-  A Turkish text-to-speech application designed to manage
-  different speech synthesis engines through a single interface on Windows.
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
-  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Flask-3.x-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
-  <img src="https://img.shields.io/badge/Language-English%20%2B%20Turkish-E30A17?style=for-the-badge" alt="Language">
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Architecture-64--bit-blue?style=flat-square">
-  <img src="https://img.shields.io/badge/Interface-Web%20UI-purple?style=flat-square">
-  <img src="https://img.shields.io/badge/Engines-Multi--Engine-success?style=flat-square">
-  <img src="https://img.shields.io/badge/Operating%20Mode-Local%20%2B%20Online-orange?style=flat-square">
+  <a href="https://www.python.org/">
+    <img src="https://img.shields.io/badge/Architecture-64--bit-blue?style=flat-square" alt="64-bit Architecture">
+  </a>
+  <a href="#uygulama-arayuzu">
+    <img src="https://img.shields.io/badge/Interface-Web%20UI-purple?style=flat-square" alt="Web UI">
+  </a>
+  <a href="#desteklenen-ses-motorlari">
+    <img src="https://img.shields.io/badge/Engines-Multi--Engine-success?style=flat-square" alt="Multi Engine">
+  </a>
+  <a href="#ses-motorlarinin-calisma-prensibi">
+    <img src="https://img.shields.io/badge/Operating%20Mode-Local%20%2B%20Online-orange?style=flat-square" alt="Local and Online">
+  </a>
 </p>
 
 </div>
