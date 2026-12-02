@@ -21,7 +21,7 @@
     <img src="https://img.shields.io/badge/Flask-3.x-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
   </a>
   <a href="#turkce-karakter-ve-unicode-destegi">
-    <img src="https://img.shields.io/badge/Language-Turkish-E30A17?style=for-the-badge" alt="Turkish">
+    <img src="https://img.shields.io/badge/Language-English%20%2B%20Turkish-E30A17?style=for-the-badge" alt="Turkish">
   </a>
 </p>
 
